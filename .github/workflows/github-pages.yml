@@ -27,10 +27,25 @@ jobs:
           node-version: "22"
       - name: Install
         run: npm ci
+      # Build WITHOUT GITHUB_PAGES_BASE_PATH. vinext's static export only
+      # prerenders all routes when there is no basePath/assetPrefix; with a
+      # basePath every route is classified as dynamic ("? Unknown") and gets
+      # skipped, leaving the site without index.html / route pages.
       - name: Build
-        env:
-          GITHUB_PAGES_BASE_PATH: ${{ github.event.repository.name }}
         run: npm run build
+      # vinext emits root-absolute URLs (href="/privacy", src="/app-icon.png",
+      # src="/assets/..."). This site is served from a project-pages subpath
+      # (/<repo>/), so rewrite every root-absolute href/src/content to the
+      # subpath. External (http(s)://, mailto:, //) values are left untouched.
+      - name: Rewrite URLs for Pages subpath
+        env:
+          PAGES_BASE_PATH: ${{ github.event.repository.name }}
+        run: |
+          set -euo pipefail
+          echo "Rewriting root-absolute URLs to prefix: /$PAGES_BASE_PATH"
+          find dist/client -name '*.html' -print0 | while IFS= read -r -d '' f; do
+            perl -i -pe 's#((?:href|src|content)=)"/(?!/)#$1"/'"$PAGES_BASE_PATH"'/#g' "$f"
+          done
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
