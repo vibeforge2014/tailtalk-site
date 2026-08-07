@@ -14,9 +14,14 @@ export default function TermsPage() {
           <img src="/app-icon.png" alt="" />
           <span>TailTalk</span>
         </Link>
-        <Link className="textAction" href="/support">
-          获取支持
-        </Link>
+        <div className="navLinks">
+          <Link className="textAction" href="/support">
+            获取支持
+          </Link>
+          <Link className="langToggle" href="/en/terms" hrefLang="en" lang="en">
+            English
+          </Link>
+        </div>
       </nav>
       <header className="legalHeader">
         <div className="shell">

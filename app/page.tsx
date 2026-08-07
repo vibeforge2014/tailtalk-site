@@ -18,6 +18,24 @@ const principles = [
   },
 ];
 
+const features = [
+  {
+    icon: "🎙️",
+    title: "双向交流",
+    body: "你说的话，变成温和的低刺激短音；录一段宠物叫声，得到情绪倾向、可能意图、判断依据和互动建议。",
+  },
+  {
+    icon: "🧠",
+    title: "个体学习",
+    body: "基于设备端的声学签名（音高、频谱、MFCC）与你的反馈，逐步形成这只宠物专属的行为画像，越用越贴近它。",
+  },
+  {
+    icon: "🐾",
+    title: "声音库",
+    body: "真实录音素材、CC0 授权、来源透明，并按风险分级安全播放：单段、不超 3 秒、不做变速变调。",
+  },
+];
+
 export default function Home() {
   return (
     <main>
@@ -29,6 +47,9 @@ export default function Home() {
         <div className="navLinks">
           <Link href="/privacy">隐私政策</Link>
           <Link href="/support">支持</Link>
+          <Link className="langToggle" href="/en" hrefLang="en" lang="en">
+            English
+          </Link>
         </div>
       </nav>
 
@@ -65,6 +86,24 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="features shell" aria-labelledby="features-title">
+        <div className="sectionIntro">
+          <span>核心能力</span>
+          <h2 id="features-title">三件事，把每次交流接起来</h2>
+        </div>
+        <div className="featureGrid">
+          {features.map((item) => (
+            <article key={item.title}>
+              <span className="featureIcon" aria-hidden="true">
+                {item.icon}
+              </span>
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <section className="principles shell" aria-labelledby="principles-title">
         <div className="sectionIntro">
           <span>我们的原则</span>
@@ -78,6 +117,28 @@ export default function Home() {
               <p>{item.body}</p>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section className="plus shell">
+        <div className="sectionIntro">
+          <span>TailTalk Plus</span>
+          <h2>免费开始，需要更多时解锁</h2>
+        </div>
+        <div className="plusGrid">
+          <article>
+            <span className="plusTier">免费</span>
+            <p>
+              每月 5 次双向互动，个体学习核心能力完全免费。未收藏录音按每只宠物 90 天或 200 条滚动清理。
+            </p>
+          </article>
+          <article>
+            <span className="plusTier">Plus</span>
+            <p>
+              解锁无限双向互动、完整语音包、多宠物个体学习，以及 7 / 30 天趋势与设备端 AI 周报。支付由 Apple
+              StoreKit 安全处理。
+            </p>
+          </article>
         </div>
       </section>
 
@@ -101,6 +162,9 @@ export default function Home() {
           <Link href="/privacy">隐私政策</Link>
           <Link href="/terms">使用条款</Link>
           <Link href="/support">支持</Link>
+          <Link className="langToggle" href="/en" hrefLang="en" lang="en">
+            English
+          </Link>
         </div>
         <p className="copyright">© 2026 TailTalk</p>
       </footer>

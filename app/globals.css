@@ -325,6 +325,111 @@ h1 {
   grid-column: 1 / -1;
 }
 
+/* Language toggle in nav + footer */
+.langToggle {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--green);
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.langToggle:hover {
+  background: var(--mint);
+  border-color: transparent;
+  color: var(--green);
+}
+
+/* Features section */
+.features {
+  padding: 110px 0;
+  border-top: 1px solid var(--line);
+}
+
+.featureGrid {
+  margin-top: 72px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.featureGrid article {
+  min-height: 260px;
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: rgba(255, 254, 250, 0.62);
+}
+
+.featureIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: var(--mint);
+  font-size: 28px;
+  line-height: 1;
+}
+
+.featureGrid h3 {
+  margin: 26px 0 12px;
+  font-size: 22px;
+  letter-spacing: -0.03em;
+}
+
+.featureGrid p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+/* TailTalk Plus section */
+.plus {
+  padding: 110px 0;
+  border-top: 1px solid var(--line);
+}
+
+.plusGrid {
+  margin-top: 72px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.plusGrid article {
+  padding: 34px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: rgba(255, 254, 250, 0.62);
+}
+
+.plusTier {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: white;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.plusGrid article:last-child .plusTier {
+  background: var(--green);
+}
+
+.plusGrid p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
 .legalPage {
   min-height: 100vh;
 }
@@ -399,6 +504,11 @@ h1 {
 
   .principleGrid,
   .trust {
+    grid-template-columns: 1fr;
+  }
+
+  .featureGrid,
+  .plusGrid {
     grid-template-columns: 1fr;
   }
 

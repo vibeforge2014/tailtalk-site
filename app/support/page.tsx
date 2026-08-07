@@ -14,9 +14,14 @@ export default function SupportPage() {
           <img src="/app-icon.png" alt="" />
           <span>TailTalk</span>
         </Link>
-        <Link className="textAction" href="/privacy">
-          隐私政策
-        </Link>
+        <div className="navLinks">
+          <Link className="textAction" href="/privacy">
+            隐私政策
+          </Link>
+          <Link className="langToggle" href="/en/support" hrefLang="en" lang="en">
+            English
+          </Link>
+        </div>
       </nav>
       <header className="legalHeader">
         <div className="shell">

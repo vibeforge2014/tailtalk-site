@@ -1,0 +1,73 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Support",
+  description: "TailTalk help and how to reach support.",
+};
+
+export default function SupportPage() {
+  return (
+    <main className="legalPage">
+      <nav className="nav shell">
+        <Link className="brand" href="/en">
+          <img src="/app-icon.png" alt="" />
+          <span>TailTalk</span>
+        </Link>
+        <div className="navLinks">
+          <Link className="textAction" href="/en/privacy">
+            Privacy
+          </Link>
+          <Link className="langToggle" href="/support" hrefLang="zh-Hans" lang="zh-Hans">
+            中文
+          </Link>
+        </div>
+      </nav>
+      <header className="legalHeader">
+        <div className="shell">
+          <span className="eyebrow">SUPPORT</span>
+          <h1>We&apos;re here to help</h1>
+          <p>Run into an issue with TailTalk, or want to share feedback? We&apos;d love to hear from you.</p>
+        </div>
+      </header>
+      <article className="legalContent shell">
+        <section>
+          <h2>FAQ</h2>
+          <p>
+            TailTalk offers probabilistic pet emotion recognition, possible intents, and interaction suggestions. It is
+            not a word-for-word translation of pet language, and it cannot make medical diagnoses.
+          </p>
+        </section>
+        <section>
+          <h2>Recording won&apos;t start</h2>
+          <p>
+            Check TailTalk&apos;s microphone permission under iPhone Settings. You can also use a sample clip during the
+            analysis flow to experience the full feature.
+          </p>
+        </section>
+        <section>
+          <h2>Restore or manage subscriptions</h2>
+          <p>
+            Choose Restore Purchase on TailTalk&apos;s Profile tab, or open the system subscription management page to
+            view, change, or cancel your subscription.
+          </p>
+        </section>
+        <section>
+          <h2>Health & unusual behavior</h2>
+          <p>
+            If your pet shows persistent, worsening, or urgent symptoms, contact a local licensed veterinarian or an
+            emergency animal hospital right away. TailTalk can only help you record observation cues.
+          </p>
+        </section>
+        <div className="supportCard">
+          <h2>Contact support</h2>
+          <p>
+            Please include your device model, iOS version, the steps where the issue occurs, and any screenshots that do
+            not contain sensitive information.
+          </p>
+          <a href="mailto:support@tailtalk.app">support@tailtalk.app</a>
+        </div>
+      </article>
+    </main>
+  );
+}
