@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EmailLink } from "@/components/email-link";
 import { sitePath } from "@/lib/site-path";
 
 export const metadata: Metadata = {
@@ -66,7 +67,7 @@ export default function SupportPage() {
             Please include your device model, iOS version, the steps where the issue occurs, and any screenshots that do
             not contain sensitive information.
           </p>
-          <a href="mailto:support@tailtalk.app">support@tailtalk.app</a>
+          <EmailLink />
         </div>
       </article>
     </main>

@@ -67,9 +67,9 @@ export default function EnHome() {
           interaction suggestions.
         </p>
         <div className="heroActions">
-          <a className="primaryAction" href="mailto:support@tailtalk.app">
+          <Link className="primaryAction" href={sitePath("/en/support")}>
             Contact us
-          </a>
+          </Link>
           <Link className="textAction" href={sitePath("/en/privacy")}>
             How data is handled <span aria-hidden="true">→</span>
           </Link>

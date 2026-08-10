@@ -65,9 +65,9 @@ export default function Home() {
           TailTalk 结合宠物声音、行为和场景线索，提供概率性的情绪识别、可能意图与低风险互动建议。
         </p>
         <div className="heroActions">
-          <a className="primaryAction" href="mailto:support@tailtalk.app">
+          <Link className="primaryAction" href={sitePath("/support")}>
             联系我们
-          </a>
+          </Link>
           <Link className="textAction" href={sitePath("/privacy")}>
             了解数据如何处理 <span aria-hidden="true">→</span>
           </Link>

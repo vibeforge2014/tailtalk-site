@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EmailLink } from "@/components/email-link";
 import { sitePath } from "@/lib/site-path";
 
 export const metadata: Metadata = {
@@ -96,7 +97,7 @@ export default function PrivacyPage() {
           <h2>Contact us</h2>
           <p>
             Questions about this privacy policy or your data? Email{" "}
-            <a href="mailto:support@tailtalk.app">support@tailtalk.app</a>.
+            <EmailLink />.
           </p>
         </section>
       </article>
