@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { sitePath } from "@/lib/site-path";
 
 const principles = [
   {
@@ -40,14 +41,14 @@ export default function EnHome() {
   return (
     <main>
       <nav className="nav shell" aria-label="Primary">
-        <Link className="brand" href="/">
-          <img src="/app-icon.png" alt="" />
+        <Link className="brand" href={sitePath("/en")}>
+          <img src={sitePath("/app-icon.png")} alt="" />
           <span>TailTalk</span>
         </Link>
         <div className="navLinks">
-          <Link href="/en/privacy">Privacy</Link>
-          <Link href="/en/support">Support</Link>
-          <Link className="langToggle" href="/" hrefLang="zh-Hans" lang="zh-Hans">
+          <Link href={sitePath("/en/privacy")}>Privacy</Link>
+          <Link href={sitePath("/en/support")}>Support</Link>
+          <Link className="langToggle" href={sitePath("/")} hrefLang="zh-Hans" lang="zh-Hans">
             中文
           </Link>
         </div>
@@ -69,7 +70,7 @@ export default function EnHome() {
           <a className="primaryAction" href="mailto:support@tailtalk.app">
             Contact us
           </a>
-          <Link className="textAction" href="/en/privacy">
+          <Link className="textAction" href={sitePath("/en/privacy")}>
             How data is handled <span aria-hidden="true">→</span>
           </Link>
         </div>
@@ -163,10 +164,10 @@ export default function EnHome() {
           <p>Pet emotion recognition & interaction log</p>
         </div>
         <div className="footerLinks">
-          <Link href="/en/privacy">Privacy</Link>
-          <Link href="/en/terms">Terms</Link>
-          <Link href="/en/support">Support</Link>
-          <Link className="langToggle" href="/" hrefLang="zh-Hans" lang="zh-Hans">
+          <Link href={sitePath("/en/privacy")}>Privacy</Link>
+          <Link href={sitePath("/en/terms")}>Terms</Link>
+          <Link href={sitePath("/en/support")}>Support</Link>
+          <Link className="langToggle" href={sitePath("/")} hrefLang="zh-Hans" lang="zh-Hans">
             中文
           </Link>
         </div>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { sitePath } from "@/lib/site-path";
 
 const principles = [
   {
@@ -40,14 +41,14 @@ export default function Home() {
   return (
     <main>
       <nav className="nav shell" aria-label="主导航">
-        <Link className="brand" href="/">
-          <img src="/app-icon.png" alt="" />
+        <Link className="brand" href={sitePath("/")}>
+          <img src={sitePath("/app-icon.png")} alt="" />
           <span>TailTalk</span>
         </Link>
         <div className="navLinks">
-          <Link href="/privacy">隐私政策</Link>
-          <Link href="/support">支持</Link>
-          <Link className="langToggle" href="/en" hrefLang="en" lang="en">
+          <Link href={sitePath("/privacy")}>隐私政策</Link>
+          <Link href={sitePath("/support")}>支持</Link>
+          <Link className="langToggle" href={sitePath("/en")} hrefLang="en" lang="en">
             English
           </Link>
         </div>
@@ -67,7 +68,7 @@ export default function Home() {
           <a className="primaryAction" href="mailto:support@tailtalk.app">
             联系我们
           </a>
-          <Link className="textAction" href="/privacy">
+          <Link className="textAction" href={sitePath("/privacy")}>
             了解数据如何处理 <span aria-hidden="true">→</span>
           </Link>
         </div>
@@ -159,10 +160,10 @@ export default function Home() {
           <p>宠物情绪识别与互动记录</p>
         </div>
         <div className="footerLinks">
-          <Link href="/privacy">隐私政策</Link>
-          <Link href="/terms">使用条款</Link>
-          <Link href="/support">支持</Link>
-          <Link className="langToggle" href="/en" hrefLang="en" lang="en">
+          <Link href={sitePath("/privacy")}>隐私政策</Link>
+          <Link href={sitePath("/terms")}>使用条款</Link>
+          <Link href={sitePath("/support")}>支持</Link>
+          <Link className="langToggle" href={sitePath("/en")} hrefLang="en" lang="en">
             English
           </Link>
         </div>

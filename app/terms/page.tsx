@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { sitePath } from "@/lib/site-path";
 
 export const metadata: Metadata = {
   title: "使用条款",
@@ -10,15 +11,15 @@ export default function TermsPage() {
   return (
     <main className="legalPage">
       <nav className="nav shell">
-        <Link className="brand" href="/">
-          <img src="/app-icon.png" alt="" />
+        <Link className="brand" href={sitePath("/")}>
+          <img src={sitePath("/app-icon.png")} alt="" />
           <span>TailTalk</span>
         </Link>
         <div className="navLinks">
-          <Link className="textAction" href="/support">
+          <Link className="textAction" href={sitePath("/support")}>
             获取支持
           </Link>
-          <Link className="langToggle" href="/en/terms" hrefLang="en" lang="en">
+          <Link className="langToggle" href={sitePath("/en/terms")} hrefLang="en" lang="en">
             English
           </Link>
         </div>

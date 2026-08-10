@@ -1,6 +1,7 @@
 import "./globals.css";
 
 import type { Metadata } from "next";
+import { sitePath } from "@/lib/site-path";
 
 export const metadata: Metadata = {
   title: {
@@ -10,8 +11,8 @@ export const metadata: Metadata = {
   description:
     "结合宠物声音、行为和场景线索，提供概率性的情绪识别、可能意图与互动建议。",
   icons: {
-    icon: "/app-icon.png",
-    apple: "/app-icon.png",
+    icon: sitePath("/app-icon.png"),
+    apple: sitePath("/app-icon.png"),
   },
   openGraph: {
     title: "TailTalk｜更细心地理解它此刻的感受",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     locale: "zh_CN",
     images: [
       {
-        url: "/og.png",
+        url: sitePath("/og.png"),
         width: 1536,
         height: 1024,
         alt: "TailTalk 宠物情绪识别与互动记录",
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "TailTalk｜更细心地理解它此刻的感受",
     description: "宠物情绪识别、可能意图与互动记录。",
-    images: ["/og.png"],
+    images: [sitePath("/og.png")],
   },
 };
 
