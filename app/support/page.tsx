@@ -46,9 +46,9 @@ export default function SupportPage() {
           </p>
         </section>
         <section>
-          <h2>恢复或管理订阅</h2>
+          <h2>功能是否需要订阅</h2>
           <p>
-            在 TailTalk 的“我的”页面选择恢复购买，或打开系统订阅管理页面查看、变更和取消订阅。
+            当前版本未启用订阅收费，连续对话、声音库、个体学习和趋势等本地功能均可直接使用。
           </p>
         </section>
         <section>

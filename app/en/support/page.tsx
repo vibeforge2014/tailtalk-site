@@ -48,10 +48,10 @@ export default function SupportPage() {
           </p>
         </section>
         <section>
-          <h2>Restore or manage subscriptions</h2>
+          <h2>Do features require a subscription?</h2>
           <p>
-            Choose Restore Purchase on TailTalk&apos;s Profile tab, or open the system subscription management page to
-            view, change, or cancel your subscription.
+            No subscription is enabled in the current release. Continuous conversations, the voice library, individual
+            learning, trends, and other on-device features are available without a purchase.
           </p>
         </section>
         <section>

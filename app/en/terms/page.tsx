@@ -29,7 +29,7 @@ export default function TermsPage() {
         <div className="shell">
           <span className="eyebrow">TERMS</span>
           <h1>Terms of Use</h1>
-          <p>Last updated: July 26, 2026</p>
+          <p>Last updated: August 11, 2026</p>
         </div>
       </header>
       <article className="legalContent shell">
@@ -50,12 +50,11 @@ export default function TermsPage() {
           </p>
         </section>
         <section>
-          <h2>Auto-renewing subscriptions</h2>
+          <h2>Current features & future purchases</h2>
           <p>
-            The cost of TailTalk Plus is charged to your Apple ID when you confirm purchase. Subscriptions auto-renew
-            unless canceled at least 24 hours before the end of the current period. You can manage or cancel your
-            subscription in your Apple ID subscription settings. Actual prices, trials, and renewal dates are as shown
-            in the App Store.
+            Subscriptions are not enabled in the current release, and the app&apos;s local features are fully open. If
+            TailTalk Plus or another in-app purchase is offered later, prices, trials, renewal, and cancellation terms
+            will be shown on the purchase screen and in the App Store, with payments handled by Apple StoreKit.
           </p>
         </section>
         <section>

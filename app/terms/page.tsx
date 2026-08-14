@@ -29,7 +29,7 @@ export default function TermsPage() {
         <div className="shell">
           <span className="eyebrow">TERMS</span>
           <h1>使用条款</h1>
-          <p>更新日期：2026 年 7 月 26 日</p>
+          <p>更新日期：2026 年 8 月 11 日</p>
         </div>
       </header>
       <article className="legalContent shell">
@@ -46,11 +46,9 @@ export default function TermsPage() {
           </p>
         </section>
         <section>
-          <h2>自动续期订阅</h2>
+          <h2>当前功能与未来购买</h2>
           <p>
-            TailTalk Plus 的费用将在确认购买时通过 Apple ID 收取。订阅会自动续期，除非你在当前订阅期结束至少 24
-            小时前取消。你可以在 Apple ID 的订阅设置中管理或取消订阅。实际价格、试用与续期日期以 App Store
-            展示为准。
+            当前版本未启用订阅收费，应用内本地功能完整开放。若未来启用 TailTalk Plus 或其他 App 内购买，实际价格、试用、续期与取消规则将以购买页面和 App Store 展示为准，并由 Apple StoreKit 处理。
           </p>
         </section>
         <section>

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { sitePath } from "@/lib/site-path";
 
+const testFlightUrl = "https://testflight.apple.com/join/W2Fsn6Fz";
+
 const principles = [
   {
     number: "01",
@@ -21,20 +23,33 @@ const principles = [
 
 const features = [
   {
+    icon: "💬",
+    title: "连续对话",
+    body: "表达想说的话、播放一次安全短声、收听宠物回应，再根据上下文决定下一句；每场最多 3 回合。",
+  },
+  {
     icon: "🎙️",
-    title: "双向交流",
-    body: "你说的话，变成温和的低刺激短音；录一段宠物叫声，得到情绪倾向、可能意图、判断依据和互动建议。",
+    title: "理解叫声",
+    body: "录制 3–15 秒猫狗叫声并补充场景，获得情绪倾向、可能意图、匹配度、判断依据和行动建议。",
   },
   {
     icon: "🧠",
     title: "个体学习",
-    body: "基于设备端的声学签名（音高、频谱、MFCC）与你的反馈，逐步形成这只宠物专属的行为画像，越用越贴近它。",
+    body: "5 条合格录音后启用个体声音比较；达到 10 条并覆盖至少 3 天后，提供 7 / 30 天趋势与设备端周报。",
   },
   {
     icon: "🐾",
     title: "声音库",
-    body: "真实录音素材、CC0 授权、来源透明，并按风险分级安全播放：单段、不超 3 秒、不做变速变调。",
+    body: "精选猫狗真实录音，来源和许可可查，并按风险分级播放；自动互动只使用低刺激素材，单段不超过 3 秒。",
   },
+];
+
+const screenshots = [
+  { src: "/screenshots/zh/conversation-home.png", alt: "TailTalk 交流首页" },
+  { src: "/screenshots/zh/guided-conversation.png", alt: "TailTalk 连续对话" },
+  { src: "/screenshots/zh/pet-sound-insights.png", alt: "TailTalk 宠物叫声分析" },
+  { src: "/screenshots/zh/voice-library.png", alt: "TailTalk 真实声音库" },
+  { src: "/screenshots/zh/private-pet-profile.png", alt: "TailTalk 本地宠物档案" },
 ];
 
 export default function Home() {
@@ -65,9 +80,9 @@ export default function Home() {
           TailTalk 结合宠物声音、行为和场景线索，提供概率性的情绪识别、可能意图与低风险互动建议。
         </p>
         <div className="heroActions">
-          <Link className="primaryAction" href={sitePath("/support")}>
-            联系我们
-          </Link>
+          <a className="primaryAction" href={testFlightUrl} target="_blank" rel="noreferrer">
+            在 TestFlight 下载 <span aria-hidden="true">↗</span>
+          </a>
           <Link className="textAction" href={sitePath("/privacy")}>
             了解数据如何处理 <span aria-hidden="true">→</span>
           </Link>
@@ -87,10 +102,27 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="screenshots shell" aria-labelledby="screenshots-title">
+        <div className="sectionIntro">
+          <span>真实产品画面</span>
+          <h2 id="screenshots-title">从一句话开始，完成一次更有依据的互动</h2>
+        </div>
+        <p className="screenshotsCopy">
+          输入文字或说一句话，TailTalk 会在设备端理解互动目标并匹配真实猫狗录音；你也可以录下宠物叫声，结合场景查看可能的情绪、意图与下一步建议。
+        </p>
+        <div className="screenshotRail" aria-label="TailTalk 应用截图">
+          {screenshots.map((screenshot) => (
+            <figure key={screenshot.src}>
+              <img src={sitePath(screenshot.src)} alt={screenshot.alt} loading="lazy" />
+            </figure>
+          ))}
+        </div>
+      </section>
+
       <section className="features shell" aria-labelledby="features-title">
         <div className="sectionIntro">
           <span>核心能力</span>
-          <h2 id="features-title">三件事，把每次交流接起来</h2>
+          <h2 id="features-title">从表达、回应到个体理解</h2>
         </div>
         <div className="featureGrid">
           {features.map((item) => (
@@ -123,21 +155,20 @@ export default function Home() {
 
       <section className="plus shell">
         <div className="sectionIntro">
-          <span>TailTalk Plus</span>
-          <h2>免费开始，需要更多时解锁</h2>
+          <span>当前版本</span>
+          <h2>完整本地功能，现已开放</h2>
         </div>
         <div className="plusGrid">
           <article>
-            <span className="plusTier">免费</span>
+            <span className="plusTier">不限次数</span>
             <p>
-              每月 5 次双向互动，个体学习核心能力完全免费。未收藏录音按每只宠物 90 天或 200 条滚动清理。
+              当前版本未启用订阅收费，连续对话、叫声分析、完整声音库和多宠物个体学习均可直接使用。
             </p>
           </article>
           <article>
-            <span className="plusTier">Plus</span>
+            <span className="plusTier">设备端档案</span>
             <p>
-              解锁无限双向互动、完整语音包、多宠物个体学习，以及 7 / 30 天趋势与设备端 AI 周报。支付由 Apple
-              StoreKit 安全处理。
+              分析成功的宠物叫声会保存在设备本地，用于回放和个体比较；每只宠物保留 90 天或 200 条，收藏样本永久保留。
             </p>
           </article>
         </div>
@@ -149,9 +180,19 @@ export default function Home() {
           <h2>当前版本的数据留在你的设备上</h2>
         </div>
         <p>
-          原始录音不会上传；宠物档案、分析摘要和互动反馈保存在设备本地。购买与订阅由 Apple StoreKit
-          处理，TailTalk 不保存完整支付信息。
+          原始录音不会上传；宠物档案、声学签名、分析摘要、录音、收藏和互动反馈都保存在设备本地，且录音不进入 iCloud 备份。
         </p>
+      </section>
+
+      <section className="download shell" aria-labelledby="download-title">
+        <div>
+          <span>抢先体验</span>
+          <h2 id="download-title">现在通过 TestFlight 体验 TailTalk</h2>
+          <p>支持 iPhone。当前测试版本无需注册账号，完整本地功能均可使用。</p>
+        </div>
+        <a className="primaryAction" href={testFlightUrl} target="_blank" rel="noreferrer">
+          前往 TestFlight <span aria-hidden="true">↗</span>
+        </a>
       </section>
 
       <footer className="footer shell">

@@ -133,6 +133,10 @@ h1 {
   background: var(--green);
 }
 
+.primaryAction span {
+  margin-left: 8px;
+}
+
 .textAction {
   color: var(--muted);
   font-size: 14px;
@@ -348,6 +352,89 @@ h1 {
   border-top: 1px solid var(--line);
 }
 
+.screenshots {
+  padding: 110px 0;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+}
+
+.screenshotsCopy {
+  max-width: 710px;
+  margin: 34px 0 54px 33.333%;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.screenshotRail {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(220px, 1fr));
+  gap: 22px;
+  overflow-x: auto;
+  padding: 8px 4px 28px;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: var(--green) transparent;
+}
+
+.screenshotRail figure {
+  margin: 0;
+  overflow: hidden;
+  scroll-snap-align: start;
+  border: 1px solid rgba(24, 48, 45, 0.2);
+  border-radius: 32px;
+  background: #101010;
+  box-shadow: 0 24px 50px rgba(24, 48, 45, 0.15);
+}
+
+.screenshotRail img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.download {
+  margin-bottom: 90px;
+  padding: 54px 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  border-radius: 36px;
+  background: var(--ink);
+  color: white;
+}
+
+.download > div > span {
+  color: var(--sun);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.download h2 {
+  margin: 14px 0 10px;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.download p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.68);
+  line-height: 1.7;
+}
+
+.download .primaryAction {
+  flex: 0 0 auto;
+  background: var(--sun);
+  color: var(--ink);
+}
+
+.download .primaryAction:hover {
+  background: white;
+}
+
 .featureGrid {
   margin-top: 72px;
   display: grid;
@@ -516,6 +603,15 @@ h1 {
     grid-template-columns: 1fr;
     gap: 20px;
   }
+
+  .screenshotsCopy {
+    margin-left: 0;
+  }
+
+  .download {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 }
 
 @media (max-width: 620px) {
@@ -556,6 +652,26 @@ h1 {
 
   .principles {
     padding: 80px 0;
+  }
+
+  .screenshots,
+  .features,
+  .plus {
+    padding: 80px 0;
+  }
+
+  .screenshotsCopy {
+    margin: 24px 0 38px;
+    font-size: 16px;
+  }
+
+  .screenshotRail {
+    grid-template-columns: repeat(5, minmax(72vw, 1fr));
+    gap: 16px;
+  }
+
+  .download {
+    padding: 36px 28px;
   }
 
   .principleGrid {

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { sitePath } from "@/lib/site-path";
 
+const testFlightUrl = "https://testflight.apple.com/join/W2Fsn6Fz";
+
 const principles = [
   {
     number: "01",
@@ -21,20 +23,32 @@ const principles = [
 
 const features = [
   {
+    icon: "💬",
+    title: "Continuous conversation",
+    body: "Express what you want to say, play one safe short sound, listen for a response, and choose the next step from context — up to 3 turns per session.",
+  },
+  {
     icon: "🎙️",
-    title: "Two-way interaction",
-    body: "Turn what you want to say into a gentle, low-stakes short sound. Or record your pet to get emotional lean, possible intent, the reasoning, and an interaction tip.",
+    title: "Understand vocalizations",
+    body: "Record 3–15 seconds of a cat or dog vocalization, add the scene, and get emotional lean, possible intent, match score, reasoning, and an action tip.",
   },
   {
     icon: "🧠",
     title: "Individual learning",
-    body: "Using on-device acoustic signatures (pitch, spectrum, MFCC) plus your feedback, TailTalk builds a behavioral profile unique to this pet — the more you use it, the closer it fits.",
+    body: "Individual comparison starts after 5 qualified recordings. With 10 recordings across at least 3 days, TailTalk adds 7 / 30-day trends and an on-device weekly report.",
   },
   {
     icon: "🐾",
     title: "Voice library",
-    body: "Real recorded sounds, CC0-licensed, with transparent sourcing and risk-tiered safe playback: a single fragment, at most 3 seconds, no pitch or speed changes.",
+    body: "A curated library of real cat and dog recordings with traceable sources and licenses. Automatic interactions use only low-stimulation clips, one at a time, for at most 3 seconds.",
   },
+];
+
+const screenshots = [
+  { src: "/screenshots/en/conversation-home.png", alt: "TailTalk conversation home" },
+  { src: "/screenshots/en/guided-conversation.png", alt: "TailTalk guided conversation" },
+  { src: "/screenshots/en/pet-sound-insights.png", alt: "TailTalk pet sound insights" },
+  { src: "/screenshots/en/private-pet-profile.png", alt: "TailTalk private pet profile" },
 ];
 
 export default function EnHome() {
@@ -67,9 +81,9 @@ export default function EnHome() {
           interaction suggestions.
         </p>
         <div className="heroActions">
-          <Link className="primaryAction" href={sitePath("/en/support")}>
-            Contact us
-          </Link>
+          <a className="primaryAction" href={testFlightUrl} target="_blank" rel="noreferrer">
+            Download on TestFlight <span aria-hidden="true">↗</span>
+          </a>
           <Link className="textAction" href={sitePath("/en/privacy")}>
             How data is handled <span aria-hidden="true">→</span>
           </Link>
@@ -89,10 +103,27 @@ export default function EnHome() {
         </div>
       </section>
 
+      <section className="screenshots shell" aria-labelledby="screenshots-title">
+        <div className="sectionIntro">
+          <span>Inside the app</span>
+          <h2 id="screenshots-title">Start with a phrase, then follow the interaction with context</h2>
+        </div>
+        <p className="screenshotsCopy">
+          Speak or type a phrase and TailTalk interprets the interaction goal on device, then matches a real cat or dog recording. You can also record your pet and add context to explore possible emotions, intent, and practical next steps.
+        </p>
+        <div className="screenshotRail" aria-label="TailTalk app screenshots">
+          {screenshots.map((screenshot) => (
+            <figure key={screenshot.src}>
+              <img src={sitePath(screenshot.src)} alt={screenshot.alt} loading="lazy" />
+            </figure>
+          ))}
+        </div>
+      </section>
+
       <section className="features shell" aria-labelledby="features-title">
         <div className="sectionIntro">
           <span>Core capabilities</span>
-          <h2 id="features-title">Three things that connect every interaction</h2>
+          <h2 id="features-title">From expression and response to individual understanding</h2>
         </div>
         <div className="featureGrid">
           {features.map((item) => (
@@ -125,22 +156,22 @@ export default function EnHome() {
 
       <section className="plus shell">
         <div className="sectionIntro">
-          <span>TailTalk Plus</span>
-          <h2>Start free, unlock more when you need it</h2>
+          <span>Current release</span>
+          <h2>Full on-device features are open now</h2>
         </div>
         <div className="plusGrid">
           <article>
-            <span className="plusTier">Free</span>
+            <span className="plusTier">Unlimited</span>
             <p>
-              5 two-way interactions per month, with core individual learning fully free. Recordings you haven&apos;t
-              favorited roll off after 90 days or 200 clips per pet.
+              Subscriptions are not enabled in the current release. Continuous conversations, vocalization analysis,
+              the full voice library, and multi-pet individual learning are available without a purchase.
             </p>
           </article>
           <article>
-            <span className="plusTier">Plus</span>
+            <span className="plusTier">On-device archive</span>
             <p>
-              Unlimited two-way interaction, the full voice library, multi-pet individual learning, and 7 / 30-day
-              trends with on-device AI weekly reports. Payments are handled securely by Apple StoreKit.
+              Successfully analyzed pet recordings stay on device for replay and individual comparison. Each pet keeps
+              90 days or 200 clips; favorites are retained until you delete them.
             </p>
           </article>
         </div>
@@ -152,10 +183,20 @@ export default function EnHome() {
           <h2>This version keeps data on your device</h2>
         </div>
         <p>
-          Raw recordings are never uploaded. Pet profiles, analysis summaries, and interaction feedback stay local on
-          your device. Purchases and subscriptions are handled by Apple StoreKit — TailTalk never stores your full
-          payment details.
+          Raw recordings are never uploaded. Pet profiles, acoustic signatures, analyses, recordings, favorites, and
+          interaction feedback stay on your device, and recordings are excluded from iCloud backup.
         </p>
+      </section>
+
+      <section className="download shell" aria-labelledby="download-title">
+        <div>
+          <span>Early access</span>
+          <h2 id="download-title">Try TailTalk now with TestFlight</h2>
+          <p>Available for iPhone. The current beta requires no account and includes all on-device features.</p>
+        </div>
+        <a className="primaryAction" href={testFlightUrl} target="_blank" rel="noreferrer">
+          Open TestFlight <span aria-hidden="true">↗</span>
+        </a>
       </section>
 
       <footer className="footer shell">
