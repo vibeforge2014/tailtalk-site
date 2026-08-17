@@ -155,20 +155,22 @@ export default function Home() {
 
       <section className="plus shell">
         <div className="sectionIntro">
-          <span>当前版本</span>
-          <h2>完整本地功能，现已开放</h2>
+          <span>TailTalk Plus</span>
+          <h2>免费开始，需要更多时解锁</h2>
         </div>
         <div className="plusGrid">
           <article>
-            <span className="plusTier">不限次数</span>
+            <span className="plusTier">免费</span>
             <p>
-              当前版本未启用订阅收费，连续对话、叫声分析、完整声音库和多宠物个体学习均可直接使用。
+              每月 5 次双向互动，个体学习核心能力完全免费。分析成功的叫声保存在设备端，未收藏录音按每只宠物 90 天或
+              200 条滚动清理，收藏样本永久保留。
             </p>
           </article>
           <article>
-            <span className="plusTier">设备端档案</span>
+            <span className="plusTier">Plus</span>
             <p>
-              分析成功的宠物叫声会保存在设备本地，用于回放和个体比较；每只宠物保留 90 天或 200 条，收藏样本永久保留。
+              解锁无限双向互动、完整语音包、多宠物个体学习，以及 7 / 30 天趋势与设备端 AI 周报。月度 ¥18，年度 ¥128（省约
+              40%），自动续订，可随时在系统设置中取消。支付由 Apple StoreKit 安全处理。
             </p>
           </article>
         </div>

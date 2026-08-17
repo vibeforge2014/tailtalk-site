@@ -156,22 +156,23 @@ export default function EnHome() {
 
       <section className="plus shell">
         <div className="sectionIntro">
-          <span>Current release</span>
-          <h2>Full on-device features are open now</h2>
+          <span>TailTalk Plus</span>
+          <h2>Start free, unlock more when you need it</h2>
         </div>
         <div className="plusGrid">
           <article>
-            <span className="plusTier">Unlimited</span>
+            <span className="plusTier">Free</span>
             <p>
-              Subscriptions are not enabled in the current release. Continuous conversations, vocalization analysis,
-              the full voice library, and multi-pet individual learning are available without a purchase.
+              5 two-way interactions per month, with core individual learning fully free. Analyzed recordings stay on
+              device; each pet keeps 90 days or 200 clips, favorites until you delete them.
             </p>
           </article>
           <article>
-            <span className="plusTier">On-device archive</span>
+            <span className="plusTier">Plus</span>
             <p>
-              Successfully analyzed pet recordings stay on device for replay and individual comparison. Each pet keeps
-              90 days or 200 clips; favorites are retained until you delete them.
+              Unlimited two-way interaction, the full voice library, multi-pet individual learning, and 7 / 30-day
+              trends with on-device AI weekly reports. ¥18 monthly or ¥128 yearly (about 40% off), auto-renewing and
+              cancellable anytime in Settings. Payments are handled securely by Apple StoreKit.
             </p>
           </article>
         </div>

@@ -39,7 +39,12 @@ jobs:
       - name: Build static site
         run: npm run build
 
-      - name: Rewrite URLs for GitHub Pages
+      - name: Rewrite URLs for GitHub Pages subpath
+        # The site serves from the custom domain tailtalk.app at the root, so
+        # the default root-path build is used as-is. Set the repo variable
+        # PAGES_SUBPATH=true to restore the /tailtalk-site/ subpath rewrite
+        # (e.g. if the custom domain is ever removed).
+        if: ${{ vars.PAGES_SUBPATH == 'true' }}
         env:
           PAGES_BASE_PATH: ${{ github.event.repository.name }}
         run: |
