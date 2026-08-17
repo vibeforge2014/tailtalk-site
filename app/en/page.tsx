@@ -171,8 +171,8 @@ export default function EnHome() {
             <span className="plusTier">Plus</span>
             <p>
               Unlimited two-way interaction, the full voice library, multi-pet individual learning, and 7 / 30-day
-              trends with on-device AI weekly reports. ¥18 monthly or ¥128 yearly (about 40% off), auto-renewing and
-              cancellable anytime in Settings. Payments are handled securely by Apple StoreKit.
+              trends with on-device AI weekly reports. ¥1 monthly or ¥6 yearly (about 50% off, auto-renewing and
+              cancellable anytime), or a one-time ¥12 lifetime unlock. Payments are handled securely by Apple StoreKit.
             </p>
           </article>
         </div>

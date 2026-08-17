@@ -169,8 +169,8 @@ export default function Home() {
           <article>
             <span className="plusTier">Plus</span>
             <p>
-              解锁无限双向互动、完整语音包、多宠物个体学习，以及 7 / 30 天趋势与设备端 AI 周报。月度 ¥18，年度 ¥128（省约
-              40%），自动续订，可随时在系统设置中取消。支付由 Apple StoreKit 安全处理。
+              解锁无限双向互动、完整语音包、多宠物个体学习，以及 7 / 30 天趋势与设备端 AI 周报。月度 ¥1、年度 ¥6（省约
+              50%，自动续订可随时取消），也可 ¥12 一次买断永久使用。支付由 Apple StoreKit 安全处理。
             </p>
           </article>
         </div>
