@@ -29,7 +29,7 @@ export default function PrivacyPage() {
         <div className="shell">
           <span className="eyebrow">PRIVACY</span>
           <h1>Privacy Policy</h1>
-          <p>Last updated: August 11, 2026</p>
+          <p>Last updated: December 19, 2026</p>
         </div>
       </header>
       <article className="legalContent shell">
@@ -61,7 +61,8 @@ export default function PrivacyPage() {
           <h2>Local storage & deletion</h2>
           <p>
             Pet profiles, acoustic signatures, analyses, recordings, favorites, interaction records, and feedback are
-            stored locally. Recordings use system file protection and are excluded from iCloud backup. You can delete
+            stored locally and never uploaded to TailTalk. Recordings and personal voices use system file protection and are
+            included in your device backup (such as iCloud Backup, if it's on). You can delete
             related data in the app; uninstalling TailTalk also deletes its local data.
           </p>
         </section>
