@@ -185,7 +185,7 @@ export default function EnHome() {
         </div>
         <p>
           Raw recordings are never uploaded. Pet profiles, acoustic signatures, analyses, recordings, favorites, and
-          interaction feedback stay on your device, and recordings are excluded from iCloud backup.
+          interaction feedback stay on your device; recordings are only included in your own device backup.
         </p>
       </section>
 

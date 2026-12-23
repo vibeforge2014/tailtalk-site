@@ -29,7 +29,7 @@ export default function PrivacyPage() {
         <div className="shell">
           <span className="eyebrow">PRIVACY</span>
           <h1>隐私政策</h1>
-          <p>更新日期：2026 年 8 月 11 日</p>
+          <p>更新日期：2026 年 12 月 19 日</p>
         </div>
       </header>
       <article className="legalContent shell">
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
         <section>
           <h2>本地存储与删除</h2>
           <p>
-            宠物档案、声学签名、分析摘要、录音、收藏、互动记录和反馈保存在你的设备本地。录音受系统文件保护且不进入 iCloud 备份。你可以在应用内删除相关数据；卸载应用也会删除本地数据。
+            宠物档案、声学签名、分析摘要、录音、收藏、互动记录和反馈保存在你的设备本地，不会上传给 TailTalk。录音和专属音色受系统文件保护，并随设备备份（如已开启 iCloud 云备份）一起备份。你可以在应用内删除相关数据；卸载应用也会删除本地数据。
           </p>
         </section>
         <section>
